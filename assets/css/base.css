@@ -1,0 +1,158 @@
+
+a {
+    text-decoration: unset !important;
+    color: white;
+}
+
+.bg-red {
+    background-color: red !important;
+}
+
+#header {
+    height: 94px;
+    background-color: white;
+    z-index: 99;
+}
+
+.header__main {
+    height: calc(94px * 100/100);
+}
+
+.logo-img {
+    height: calc(94px * 100/100);
+}
+
+.logo-title {
+    margin-left: 6px;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.search-wrap {
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.search-wrap input {
+    flex: 1;
+    border: none;
+    outline: none;
+}
+
+.search-button {
+    cursor: pointer;
+}
+
+.header__btn-icon {
+    cursor: pointer;
+}
+
+.cart-icon {
+    display: block;
+    font-size: 25px;
+    color: #333;
+}
+
+.cart-quantity {
+    padding: 1px 0;
+    top: -5px;
+    right: 0px;
+    width: 24px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    line-height: 1;
+}
+
+.header__account {
+    cursor: pointer;
+}
+
+.admin__sub-menu,
+.header__sub-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100px;
+    background-color: white;
+    animation: showIn, linear, .3s;
+    display: none;
+}
+
+.admin__sub-menu a,
+.header__sub-menu a {
+    display: block;
+    padding: 6px;
+    color: #666;
+}
+
+.admin__sub-menu a:hover,
+.header__sub-menu a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.admin__nav-info:hover .admin__sub-menu,
+.header__account:hover .header__sub-menu {
+    display: block;
+}
+
+.header__navbar {
+    height: calc(94px * 40/100);
+}
+
+.header__navbar-lst {
+    height: 100%;
+}
+
+.header__navbar-link {
+    line-height: 36px;
+    font-weight: 600;
+}
+
+.header__navbar-item--title+.header__navbar-item--title {
+    margin-left: 40px;
+}
+
+.header__navbar-item:hover>.header__navbar-sub {
+    display: block;
+}
+
+.header__navbar-sub {
+    top: calc(100% + 4px);
+    min-width: 200px;
+    animation: showIn linear 0.3s;
+    display: none;
+}
+
+.header__navbar-sub::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+}
+
+.header__navbar-sub .header__navbar-link {
+    padding: 0 8px;
+}
+
+.header__navbar-item:hover>.header__navbar-link {
+    opacity: 0.6;
+}
+
+#content-wrap {
+    position: fixed;
+    top: 94px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: scroll;
+    scroll-behavior: smooth;
+}
+
+.footer-link {
+    color: black;
+}
